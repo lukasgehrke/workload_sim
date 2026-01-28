@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workload_sim"
+version = "0.1.0"
+description = "A minimal, reliable workload stream simulator for cognitive load signals"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+workload-sim = "workload_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
