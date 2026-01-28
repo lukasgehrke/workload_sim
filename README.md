@@ -4,7 +4,7 @@ Continuous cognitive workload signal (0.0–1.0) for prototyping.
 
 ## Setup
 
-Requires [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Uses [uv](https://docs.astral.sh/uv/) for simplicity, but any package manager works.
 
 **macOS/Linux:**
 
